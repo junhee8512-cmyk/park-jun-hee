@@ -1,0 +1,6 @@
+{
+  "name": "AI Creator 박준희",
+  "description": "AI로 브랜드를 설계하고 이야기를 만들며 사람들의 기억에 남는 경험을 디자인하는 AI Creator 박준희의 브랜드 포트폴리오.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
